@@ -1,0 +1,28 @@
+name: Update contribution graph
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 06:17 Riyadh time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/update-heatmap.js
+      - name: Commit and rebuild the site if the graph changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet index.html && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update contribution graph" index.html
+          git push
+          # pushes made with the workflow token do not trigger a Pages build on their own
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
