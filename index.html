@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usman Siddique — Customer Success & Retention Lead</title>
+<meta name="description" content="Customer Success & Retention Lead in Riyadh. 8+ years in sales and customer success, leading a retention team of 9 in the Saudi vehicle tracking sector.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4efe6; --paper-2:#ebe4d6; --ink:#16181d; --ink-2:#4a4d55;
+  --accent:#d4471c; --line:#16181d22;
+  --serif:'Fraunces',Georgia,serif; --sans:'Hanken Grotesk',system-ui,sans-serif;
+  --pad:clamp(1.25rem,5vw,4rem);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--ink);color:var(--paper);padding:.5rem 1rem;z-index:9}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.mark{font:800 1.1rem var(--serif);text-decoration:none;letter-spacing:-.01em}
+.mark span{color:var(--accent)}
+nav ul{display:flex;gap:1.75rem;list-style:none;padding:0;font-size:.95rem;font-weight:500}
+nav ul a{text-decoration:none;padding:.25rem 0;border-bottom:2px solid transparent;transition:border-color .2s}
+nav ul a:hover,nav ul a:focus-visible{border-color:var(--accent)}
+
+/* hero */
+.hero{padding:clamp(3.5rem,9vw,7rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.eyebrow{font:600 .8rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+h1{font:800 clamp(2.9rem,8.5vw,6.8rem)/.98 var(--serif);letter-spacing:-.035em;margin:1rem 0 1.5rem;font-variation-settings:"opsz" 144}
+h1 em{font-style:italic;font-weight:400;color:var(--accent)}
+.lede{max-width:40rem;font-size:clamp(1.1rem,2vw,1.3rem);color:var(--ink-2)}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;border:2px solid var(--ink);font-weight:600;text-decoration:none;transition:transform .15s,background .15s,color .15s}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn:hover,.btn:focus-visible{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--accent)}
+.btn:active{transform:none;box-shadow:none}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-top:clamp(2.5rem,6vw,4.5rem)}
+.stat{padding:1.5rem 1rem 1.5rem 0}
+.stat+.stat{padding-left:1.25rem;border-left:1px solid var(--line)}
+.stat b{display:block;font:800 clamp(2.2rem,5vw,3.6rem)/1 var(--serif);letter-spacing:-.03em}
+.stat span{font-size:.9rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(3rem,7vw,5.5rem) 0;border-top:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:clamp(1.5rem,4vw,4rem)}
+h2{font:600 .85rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);padding-top:.5rem}
+h3{font:600 clamp(1.35rem,2.6vw,1.75rem)/1.2 var(--serif);letter-spacing:-.015em}
+.meta{color:var(--ink-2);font-size:.95rem;margin:.25rem 0 1rem}
+ul.pts{padding-left:1.1rem;display:grid;gap:.55rem}
+ul.pts li::marker{color:var(--accent)}
+.job+.job{margin-top:3rem;padding-top:2.5rem;border-top:1px solid var(--line)}
+
+/* projects */
+.projects{display:grid;gap:1.25rem}
+.card{background:var(--paper-2);padding:1.75rem;border-left:5px solid var(--accent);transition:transform .2s}
+.card:hover{transform:translateX(6px)}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2)}
+.card:nth-child(2){border-color:var(--ink)}
+.card:nth-child(3){border-color:#2f6f5e}
+
+/* skills */
+.skills{display:grid;gap:1.75rem}
+.skill{display:grid;grid-template-columns:minmax(0,180px) 1fr;gap:1rem;padding-bottom:1.75rem;border-bottom:1px solid var(--line)}
+.skill:last-child{border:0}
+.skill h3{font-size:1.1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tags li{list-style:none;border:1px solid var(--ink);padding:.15rem .7rem;font-size:.9rem;border-radius:99px}
+
+dl.facts{display:grid;grid-template-columns:8rem 1fr;gap:.9rem 1rem}
+dt{font-weight:600}dd{color:var(--ink-2)}
+
+/* builds */
+.builds{display:grid;gap:3rem;min-width:0}
+.build+.build{padding-top:2.5rem;border-top:1px solid var(--line)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:1rem}
+.shots img{width:100%;height:auto;aspect-ratio:1280/690;object-fit:cover;object-position:top;border:1px solid var(--line);box-shadow:5px 5px 0 var(--paper-2)}
+.model{margin-top:1rem}
+.heat{overflow-x:auto}
+.heat svg{display:block;width:100%;min-width:560px;height:auto}
+.heat .l0{fill:var(--paper-2)}.heat .l1{fill:#efb49d}.heat .l2{fill:#e38a66}.heat .l3{fill:#d4471c}.heat .l4{fill:#8f2c0d}
+.sec>*{min-width:0}
+
+/* contact */
+.contact h2{color:var(--paper-2)}
+.contact{background:var(--ink);color:var(--paper);border:0}
+.contact .big{font:800 clamp(2rem,6vw,4.5rem)/1.05 var(--serif);letter-spacing:-.03em;margin-bottom:2rem}
+.contact .big em{color:var(--accent);font-weight:400}
+.links{display:flex;flex-wrap:wrap;gap:.75rem 2rem;font-size:1.1rem}
+.links a{border-bottom:2px solid var(--accent);text-decoration:none;padding-bottom:2px}
+.links a:hover{color:var(--accent)}
+footer{background:var(--ink);color:#ffffff88;padding:0 0 2rem;font-size:.85rem}
+
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.hero .eyebrow,.hero h1,.hero .lede,.hero .cta,.hero .stats{animation:up .8s cubic-bezier(.16,1,.3,1) both}
+.hero h1{animation-delay:.1s}.hero .lede{animation-delay:.22s}.hero .cta{animation-delay:.34s}.hero .stats{animation-delay:.48s}
+h1 em{display:inline-block;animation:up .9s .35s cubic-bezier(.16,1,.3,1) both}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:9}
+.heat rect{opacity:0}.heat.in rect{animation:pop .4s calc(var(--i)*3ms) both}
+.build{transition:transform .25s}.build:hover{transform:translateX(6px)}
+.tags li{transition:background .2s,color .2s,border-color .2s}.tags li:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.stat b{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.card,.btn,.build,.tags li{transition:none}.hero *,.heat rect{animation:none!important;opacity:1!important}#bar{display:none}}
+@media (max-width:760px){
+  nav ul{gap:1rem;font-size:.85rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){padding-left:0;border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .sec,.skill,.shots{grid-template-columns:1fr}
+  nav ul{gap:.7rem;font-size:.8rem}
+  dl.facts{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.8rem}
+}
+@media (max-width:340px){nav ul{gap:.5rem;font-size:.74rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="bar"></div>
+<header>
+  <div class="wrap"><nav aria-label="Main navigation">
+    <a class="mark" href="#top">US<span>.</span></a>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#builds">Apps</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav></div>
+</header>
+
+<main id="main">
+<div class="wrap" id="top">
+  <div class="hero">
+    <p class="eyebrow">Customer Success · Product Operations · Data &amp; AI</p>
+    <h1>Usman <em>Siddique</em></h1>
+    <p class="lede">Riyadh-based Customer Success and Retention Lead. Eight-plus years in sales and customer success, four of them in the Saudi vehicle tracking sector. I lead the team that keeps customers renewing, and I turn what the business needs into requirements the developers can build.</p>
+    <div class="cta">
+      <a class="btn solid" href="#contact">Get in touch</a>
+      <a class="btn" href="#experience">See my experience</a>
+    </div>
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>8+</b><span>years in sales &amp; customer success</span></div>
+      <div class="stat" role="listitem"><b>9</b><span>people on the retention team I lead</span></div>
+      <div class="stat" role="listitem"><b>95%</b><span>customer satisfaction on inquiries &amp; complaints</span></div>
+      <div class="stat" role="listitem"><b>+20%</b><span>revenue growth as Sales Executive</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="experience"><div class="wrap sec">
+  <h2>Experience</h2>
+  <div>
+    <article class="job rv">
+      <h3>Customer Success Lead, Retention &amp; Operations</h3>
+      <p class="meta">Cold Solution Tracking · Riyadh, Saudi Arabia · 05/2022 – Present<br>Grew from CS Executive to Senior Executive CS Ops to CS Lead</p>
+      <ul class="pts">
+        <li>Lead the Retention team of 9 (calling agents, renewal coordinators, customer handling and upsell) and own company-wide renewal performance across Retail, B2B and Corporate segments.</li>
+        <li>Designed a revenue-linked KPI and performance monitoring framework for the Retention department.</li>
+        <li>Define product requirements and coordinate with the development team on system enhancements, including the Auto Call Pro platform and WASL integration.</li>
+        <li>Managed customer inquiries and complaints with a 95% satisfaction rate.</li>
+        <li>Build dashboards in Power BI, Looker Studio and Excel to track customer trends, renewals and agent performance; run surveys and data analysis to improve retention.</li>
+        <li>Created sales training material, including role-play scripts built on structured sales and objection-handling frameworks for renewal and upsell calls.</li>
+        <li>Manage SMS campaign data and reporting in Excel, matching delivery statuses to contact lists.</li>
+        <li>Maintain accurate customer records and support order processing, billing and service orders.</li>
+      </ul>
+    </article>
+    <article class="job rv">
+      <h3>Sales Executive</h3>
+      <p class="meta">Oppo Mobile Technologies Pvt. Ltd. · 12/2016 – 11/2021</p>
+      <ul class="pts">
+        <li>Developed and implemented sales strategies that increased revenue by 20%.</li>
+        <li>Conducted market research to identify new business opportunities.</li>
+        <li>Worked with internal teams to ensure timely delivery of products and services to clients.</li>
+        <li>Delivered presentations to clients and prospects showcasing products and services.</li>
+        <li>Tracked and reported sales metrics, including revenue, pipeline and conversion rates.</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap sec">
+  <h2>Key projects</h2>
+  <div class="projects">
+    <article class="card rv">
+      <h3>Retention KPI Framework</h3>
+      <p>A revenue-linked KPI and monitoring model covering renewals across Retail, B2B and Corporate, with clear roles and targets for each member of the retention team.</p>
+    </article>
+    <article class="card rv">
+      <h3>Auto Call Pro</h3>
+      <p>Product requirements and rollout. I define what the platform needs to do and work with the development team to get it built and into the hands of the retention team.</p>
+    </article>
+    <article class="card rv">
+      <h3>AI-driven commercial vehicle database</h3>
+      <p>Leading a project to build a commercial vehicle database for Saudi Arabia and the GCC, using AI-assisted workflows.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="builds"><div class="wrap sec">
+  <h2>Apps I&rsquo;ve built</h2>
+  <div class="builds">
+    <article class="build rv">
+      <h3>RenewalHub &mdash; renewal operations app</h3>
+      <p class="meta">Internal web app for a vehicle tracking retention team &middot; Built with AI-assisted development</p>
+      <p>One place to follow every expiring subscription from first call to closed sale.</p>
+      <dl class="facts model">
+        <dt>Pipeline</dt><dd>Stage-by-stage renewal cases, daily requests, missing-document follow-up and expiry tracking.</dd>
+        <dt>Calling</dt><dd>Live calling board, call attempts, call quality scores and coaching notes.</dd>
+        <dt>Performance</dt><dd>KPI scorecards, revenue targets per agent, attendance and master reports.</dd>
+        <dt>Integrations</dt><dd>ERP (Odoo), phone system (3CX) and Auto Call Pro reporting.</dd>
+        <dt>Stack</dt><dd>Firebase hosting and Firestore with security rules and a content security policy.</dd>
+      </dl>
+    </article>
+    <article class="build rv">
+      <h3>ShiftDesk &mdash; workforce management for call centres</h3>
+      <p class="meta">Live in a call-centre team &middot; Multi-company SaaS version in development &middot; Built with AI-assisted development</p>
+      <p>Shifts, attendance, breaks and leave for call-centre agents, in one place for managers and agents.</p>
+      <dl class="facts model">
+        <dt>Agents</dt><dd>See their shift, start and end breaks, request leave and read announcements.</dd>
+        <dt>Managers</dt><dd>Roster, leave approvals, requests, announcements and attendance reports.</dd>
+        <dt>SaaS version</dt><dd>Multiple companies on one system, each fully isolated with row-level security, email invitations and role-based access (owner, admin, sub-admin, manager, agent). Backed by 119 automated tests.</dd>
+        <dt>Stack</dt><dd>Supabase (Postgres and Auth), Vite, PWA for mobile.</dd>
+      </dl>
+    </article>
+    <article class="build rv">
+      <h3>Noorento &mdash; chauffeur &amp; Umrah travel platform</h3>
+      <p class="meta"><a href="https://noorento.com" rel="noopener">noorento.com</a> &middot; Built with AI-assisted development</p>
+      <div class="shots"><img src="img/noorento-home.png" alt="Noorento home page" width="1280" height="800" loading="lazy"><img src="img/noorento-packages.png" alt="Noorento Umrah packages page" width="1280" height="800" loading="lazy"></div>
+      <p>Customers book a chauffeured vehicle on a fixed-price route, or a full Umrah package, in Jeddah, Makkah, Madinah and Taif.</p>
+      <dl class="facts model">
+        <dt>Customer web</dt><dd>3-step ride booking, Umrah packages with departures and per-occupancy pricing, quotation PDF, saved travellers, coupons, blog and Umrah guide.</dd>
+        <dt>Admin</dt><dd>Bookings and dispatch, drivers, vehicles, routes, expenses, quotes, fleet map, reports, business accounts, partner commission.</dd>
+        <dt>API</dt><dd>NestJS, Prisma and PostgreSQL with 40+ data models, role-based access, rate limiting, encrypted passport numbers.</dd>
+        <dt>Mobile</dt><dd>Flutter customer and driver apps (in development).</dd>
+        <dt>Integrations</dt><dd>Stripe payments, email and push notifications, live trip tracking, flight lookup, AI chat assistant. Some are built and waiting for production keys.</dd>
+      </dl>
+    </article>
+    <article class="build rv">
+      <h3>Anmol Mobile &mdash; online store &amp; shop admin</h3>
+      <p class="meta"><a href="https://www.anmolmobile.store" rel="noopener">anmolmobile.store</a> &middot; Mobile phone shop, Abbottabad</p>
+      <div class="shots"><img src="img/anmol-home.png" alt="Anmol Mobile home page" width="1280" height="800" loading="lazy"><img src="img/anmol-mobiles.png" alt="Anmol Mobile phone listing with filters" width="1280" height="800" loading="lazy"></div>
+      <p>A live store with Cash on Delivery and order tracking, plus an admin panel that runs the shop.</p>
+      <dl class="facts model">
+        <dt>Store</dt><dd>Search and filters (brand, price, RAM, storage, PTA, warranty), new and used phones, cart, wishlist, checkout, customer accounts.</dd>
+        <dt>Admin</dt><dd>Orders, products and variants, stock by IMEI, counter sales (POS), cash book, khata, reports.</dd>
+        <dt>Stack</dt><dd>Next.js 16, Supabase (Postgres with row-level security), Vercel.</dd>
+      </dl>
+    </article>
+    <article class="build rv">
+      <h3>More builds</h3>
+      <ul class="pts">
+        <li><b>Renewal operations platform</b> &mdash; daily email alerts for vehicles about to expire.</li>
+        <li><b>Sales and SMS delivery dashboards</b> &mdash; invoice and campaign reporting.</li>
+        <li><b>Kitchen Buddy</b> &mdash; kitchen management app with Android and iOS projects.</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<section id="ai"><div class="wrap sec">
+  <h2>Claude &amp; AI</h2>
+  <div class="skills">
+    <div class="skill rv"><h3>Building with Claude Code</h3><ul class="tags"><li>Planning and specs</li><li>Full-stack app building</li><li>Code review</li><li>Testing</li><li>Deployment</li></ul></div>
+    <div class="skill rv"><h3>Claude skills I use</h3><ul class="tags"><li>UI/UX design</li><li>Web animation</li><li>SEO audits</li><li>Charts and data visualisation</li><li>Mobile app UX</li><li>Custom marketing skill for Noorento</li></ul></div>
+    <div class="skill rv"><h3>Connected tools (MCP)</h3><ul class="tags"><li>Supabase</li><li>Gmail and Outlook</li><li>Google Drive</li><li>Browser automation</li></ul></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap sec">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill rv"><h3>Customer Success &amp; Retention</h3><ul class="tags"><li>Renewals &amp; retention strategy</li><li>Upselling</li><li>CRM management</li><li>Complaint handling</li><li>Order processing</li><li>Client communication</li></ul></div>
+    <div class="skill rv"><h3>Leadership</h3><ul class="tags"><li>Team management (9 people)</li><li>KPI-based performance management</li><li>Sales &amp; call training</li></ul></div>
+    <div class="skill rv"><h3>Product &amp; AI</h3><ul class="tags"><li>Product requirements documents</li><li>Workflow &amp; user-flow design</li><li>Dev-team coordination</li><li>WASL integration</li><li>AI-assisted workflows &amp; automation</li></ul></div>
+    <div class="skill rv"><h3>Data &amp; BI</h3><ul class="tags"><li>Power BI</li><li>Looker Studio</li><li>Excel (pivots, advanced formulas)</li><li>SQL</li><li>Python</li><li>KPI tracking</li><li>Reporting automation</li></ul></div>
+    <div class="skill rv"><h3>Sales &amp; Strategy</h3><ul class="tags"><li>Sales strategy</li><li>Market research</li><li>Revenue tracking</li><li>Forecasting</li><li>Cross-functional collaboration</li></ul></div>
+  </div>
+</div></section>
+
+<section id="activity"><div class="wrap sec">
+  <h2>GitHub activity</h2>
+  <div class="rv">
+    <h3>305 contributions in the last 12 months</h3>
+    <p class="meta">Mostly private repositories &middot; TypeScript, JavaScript, Python &middot; snapshot 12/2026</p>
+    <div class="heat"><svg viewBox="0 0 689 91" role="img" aria-label="GitHub contribution calendar: 305 contributions in the last 12 months"><rect class="l0" x="0" y="0" width="10" height="10" rx="2"><title>2025-12-14: 0</title></rect><rect class="l0" x="0" y="13" width="10" height="10" rx="2"><title>2025-12-15: 0</title></rect><rect class="l0" x="0" y="26" width="10" height="10" rx="2"><title>2025-12-16: 0</title></rect><rect class="l0" x="0" y="39" width="10" height="10" rx="2"><title>2025-12-17: 0</title></rect><rect class="l0" x="0" y="52" width="10" height="10" rx="2"><title>2025-12-18: 0</title></rect><rect class="l0" x="0" y="65" width="10" height="10" rx="2"><title>2025-12-19: 0</title></rect><rect class="l0" x="0" y="78" width="10" height="10" rx="2"><title>2025-12-20: 0</title></rect><rect class="l0" x="13" y="0" width="10" height="10" rx="2"><title>2025-12-21: 0</title></rect><rect class="l0" x="13" y="13" width="10" height="10" rx="2"><title>2025-12-22: 0</title></rect><rect class="l0" x="13" y="26" width="10" height="10" rx="2"><title>2025-12-23: 0</title></rect><rect class="l0" x="13" y="39" width="10" height="10" rx="2"><title>2025-12-24: 0</title></rect><rect class="l0" x="13" y="52" width="10" height="10" rx="2"><title>2025-12-25: 0</title></rect><rect class="l0" x="13" y="65" width="10" height="10" rx="2"><title>2025-12-26: 0</title></rect><rect class="l0" x="13" y="78" width="10" height="10" rx="2"><title>2025-12-27: 0</title></rect><rect class="l0" x="26" y="0" width="10" height="10" rx="2"><title>2025-12-28: 0</title></rect><rect class="l0" x="26" y="13" width="10" height="10" rx="2"><title>2025-12-29: 0</title></rect><rect class="l0" x="26" y="26" width="10" height="10" rx="2"><title>2025-12-30: 0</title></rect><rect class="l0" x="26" y="39" width="10" height="10" rx="2"><title>2025-12-31: 0</title></rect><rect class="l0" x="26" y="52" width="10" height="10" rx="2"><title>2026-01-01: 0</title></rect><rect class="l0" x="26" y="65" width="10" height="10" rx="2"><title>2026-01-02: 0</title></rect><rect class="l0" x="26" y="78" width="10" height="10" rx="2"><title>2026-01-03: 0</title></rect><rect class="l0" x="39" y="0" width="10" height="10" rx="2"><title>2026-01-04: 0</title></rect><rect class="l0" x="39" y="13" width="10" height="10" rx="2"><title>2026-01-05: 0</title></rect><rect class="l0" x="39" y="26" width="10" height="10" rx="2"><title>2026-01-06: 0</title></rect><rect class="l0" x="39" y="39" width="10" height="10" rx="2"><title>2026-01-07: 0</title></rect><rect class="l0" x="39" y="52" width="10" height="10" rx="2"><title>2026-01-08: 0</title></rect><rect class="l0" x="39" y="65" width="10" height="10" rx="2"><title>2026-01-09: 0</title></rect><rect class="l0" x="39" y="78" width="10" height="10" rx="2"><title>2026-01-10: 0</title></rect><rect class="l0" x="52" y="0" width="10" height="10" rx="2"><title>2026-01-11: 0</title></rect><rect class="l0" x="52" y="13" width="10" height="10" rx="2"><title>2026-01-12: 0</title></rect><rect class="l0" x="52" y="26" width="10" height="10" rx="2"><title>2026-01-13: 0</title></rect><rect class="l0" x="52" y="39" width="10" height="10" rx="2"><title>2026-01-14: 0</title></rect><rect class="l0" x="52" y="52" width="10" height="10" rx="2"><title>2026-01-15: 0</title></rect><rect class="l0" x="52" y="65" width="10" height="10" rx="2"><title>2026-01-16: 0</title></rect><rect class="l0" x="52" y="78" width="10" height="10" rx="2"><title>2026-01-17: 0</title></rect><rect class="l0" x="65" y="0" width="10" height="10" rx="2"><title>2026-01-18: 0</title></rect><rect class="l0" x="65" y="13" width="10" height="10" rx="2"><title>2026-01-19: 0</title></rect><rect class="l0" x="65" y="26" width="10" height="10" rx="2"><title>2026-01-20: 0</title></rect><rect class="l0" x="65" y="39" width="10" height="10" rx="2"><title>2026-01-21: 0</title></rect><rect class="l0" x="65" y="52" width="10" height="10" rx="2"><title>2026-01-22: 0</title></rect><rect class="l0" x="65" y="65" width="10" height="10" rx="2"><title>2026-01-23: 0</title></rect><rect class="l0" x="65" y="78" width="10" height="10" rx="2"><title>2026-01-24: 0</title></rect><rect class="l0" x="78" y="0" width="10" height="10" rx="2"><title>2026-01-25: 0</title></rect><rect class="l0" x="78" y="13" width="10" height="10" rx="2"><title>2026-01-26: 0</title></rect><rect class="l0" x="78" y="26" width="10" height="10" rx="2"><title>2026-01-27: 0</title></rect><rect class="l0" x="78" y="39" width="10" height="10" rx="2"><title>2026-01-28: 0</title></rect><rect class="l0" x="78" y="52" width="10" height="10" rx="2"><title>2026-01-29: 0</title></rect><rect class="l0" x="78" y="65" width="10" height="10" rx="2"><title>2026-01-30: 0</title></rect><rect class="l0" x="78" y="78" width="10" height="10" rx="2"><title>2026-01-31: 0</title></rect><rect class="l0" x="91" y="0" width="10" height="10" rx="2"><title>2026-02-01: 0</title></rect><rect class="l0" x="91" y="13" width="10" height="10" rx="2"><title>2026-02-02: 0</title></rect><rect class="l0" x="91" y="26" width="10" height="10" rx="2"><title>2026-02-03: 0</title></rect><rect class="l0" x="91" y="39" width="10" height="10" rx="2"><title>2026-02-04: 0</title></rect><rect class="l0" x="91" y="52" width="10" height="10" rx="2"><title>2026-02-05: 0</title></rect><rect class="l0" x="91" y="65" width="10" height="10" rx="2"><title>2026-02-06: 0</title></rect><rect class="l0" x="91" y="78" width="10" height="10" rx="2"><title>2026-02-07: 0</title></rect><rect class="l0" x="104" y="0" width="10" height="10" rx="2"><title>2026-02-08: 0</title></rect><rect class="l0" x="104" y="13" width="10" height="10" rx="2"><title>2026-02-09: 0</title></rect><rect class="l0" x="104" y="26" width="10" height="10" rx="2"><title>2026-02-10: 0</title></rect><rect class="l3" x="104" y="39" width="10" height="10" rx="2"><title>2026-02-11: 7</title></rect><rect class="l4" x="104" y="52" width="10" height="10" rx="2"><title>2026-02-12: 25</title></rect><rect class="l0" x="104" y="65" width="10" height="10" rx="2"><title>2026-02-13: 0</title></rect><rect class="l0" x="104" y="78" width="10" height="10" rx="2"><title>2026-02-14: 0</title></rect><rect class="l0" x="117" y="0" width="10" height="10" rx="2"><title>2026-02-15: 0</title></rect><rect class="l0" x="117" y="13" width="10" height="10" rx="2"><title>2026-02-16: 0</title></rect><rect class="l0" x="117" y="26" width="10" height="10" rx="2"><title>2026-02-17: 0</title></rect><rect class="l0" x="117" y="39" width="10" height="10" rx="2"><title>2026-02-18: 0</title></rect><rect class="l0" x="117" y="52" width="10" height="10" rx="2"><title>2026-02-19: 0</title></rect><rect class="l0" x="117" y="65" width="10" height="10" rx="2"><title>2026-02-20: 0</title></rect><rect class="l0" x="117" y="78" width="10" height="10" rx="2"><title>2026-02-21: 0</title></rect><rect class="l0" x="130" y="0" width="10" height="10" rx="2"><title>2026-02-22: 0</title></rect><rect class="l0" x="130" y="13" width="10" height="10" rx="2"><title>2026-02-23: 0</title></rect><rect class="l0" x="130" y="26" width="10" height="10" rx="2"><title>2026-02-24: 0</title></rect><rect class="l0" x="130" y="39" width="10" height="10" rx="2"><title>2026-02-25: 0</title></rect><rect class="l0" x="130" y="52" width="10" height="10" rx="2"><title>2026-02-26: 0</title></rect><rect class="l0" x="130" y="65" width="10" height="10" rx="2"><title>2026-02-27: 0</title></rect><rect class="l0" x="130" y="78" width="10" height="10" rx="2"><title>2026-02-28: 0</title></rect><rect class="l0" x="143" y="0" width="10" height="10" rx="2"><title>2026-03-01: 0</title></rect><rect class="l0" x="143" y="13" width="10" height="10" rx="2"><title>2026-03-02: 0</title></rect><rect class="l0" x="143" y="26" width="10" height="10" rx="2"><title>2026-03-03: 0</title></rect><rect class="l0" x="143" y="39" width="10" height="10" rx="2"><title>2026-03-04: 0</title></rect><rect class="l0" x="143" y="52" width="10" height="10" rx="2"><title>2026-03-05: 0</title></rect><rect class="l0" x="143" y="65" width="10" height="10" rx="2"><title>2026-03-06: 0</title></rect><rect class="l0" x="143" y="78" width="10" height="10" rx="2"><title>2026-03-07: 0</title></rect><rect class="l0" x="156" y="0" width="10" height="10" rx="2"><title>2026-03-08: 0</title></rect><rect class="l0" x="156" y="13" width="10" height="10" rx="2"><title>2026-03-09: 0</title></rect><rect class="l0" x="156" y="26" width="10" height="10" rx="2"><title>2026-03-10: 0</title></rect><rect class="l0" x="156" y="39" width="10" height="10" rx="2"><title>2026-03-11: 0</title></rect><rect class="l0" x="156" y="52" width="10" height="10" rx="2"><title>2026-03-12: 0</title></rect><rect class="l0" x="156" y="65" width="10" height="10" rx="2"><title>2026-03-13: 0</title></rect><rect class="l0" x="156" y="78" width="10" height="10" rx="2"><title>2026-03-14: 0</title></rect><rect class="l0" x="169" y="0" width="10" height="10" rx="2"><title>2026-03-15: 0</title></rect><rect class="l0" x="169" y="13" width="10" height="10" rx="2"><title>2026-03-16: 0</title></rect><rect class="l0" x="169" y="26" width="10" height="10" rx="2"><title>2026-03-17: 0</title></rect><rect class="l0" x="169" y="39" width="10" height="10" rx="2"><title>2026-03-18: 0</title></rect><rect class="l0" x="169" y="52" width="10" height="10" rx="2"><title>2026-03-19: 0</title></rect><rect class="l0" x="169" y="65" width="10" height="10" rx="2"><title>2026-03-20: 0</title></rect><rect class="l0" x="169" y="78" width="10" height="10" rx="2"><title>2026-03-21: 0</title></rect><rect class="l0" x="182" y="0" width="10" height="10" rx="2"><title>2026-03-22: 0</title></rect><rect class="l0" x="182" y="13" width="10" height="10" rx="2"><title>2026-03-23: 0</title></rect><rect class="l0" x="182" y="26" width="10" height="10" rx="2"><title>2026-03-24: 0</title></rect><rect class="l0" x="182" y="39" width="10" height="10" rx="2"><title>2026-03-25: 0</title></rect><rect class="l0" x="182" y="52" width="10" height="10" rx="2"><title>2026-03-26: 0</title></rect><rect class="l0" x="182" y="65" width="10" height="10" rx="2"><title>2026-03-27: 0</title></rect><rect class="l0" x="182" y="78" width="10" height="10" rx="2"><title>2026-03-28: 0</title></rect><rect class="l0" x="195" y="0" width="10" height="10" rx="2"><title>2026-03-29: 0</title></rect><rect class="l0" x="195" y="13" width="10" height="10" rx="2"><title>2026-03-30: 0</title></rect><rect class="l0" x="195" y="26" width="10" height="10" rx="2"><title>2026-03-31: 0</title></rect><rect class="l0" x="195" y="39" width="10" height="10" rx="2"><title>2026-04-01: 0</title></rect><rect class="l0" x="195" y="52" width="10" height="10" rx="2"><title>2026-04-02: 0</title></rect><rect class="l0" x="195" y="65" width="10" height="10" rx="2"><title>2026-04-03: 0</title></rect><rect class="l3" x="195" y="78" width="10" height="10" rx="2"><title>2026-04-04: 9</title></rect><rect class="l0" x="208" y="0" width="10" height="10" rx="2"><title>2026-04-05: 0</title></rect><rect class="l3" x="208" y="13" width="10" height="10" rx="2"><title>2026-04-06: 9</title></rect><rect class="l0" x="208" y="26" width="10" height="10" rx="2"><title>2026-04-07: 0</title></rect><rect class="l0" x="208" y="39" width="10" height="10" rx="2"><title>2026-04-08: 0</title></rect><rect class="l0" x="208" y="52" width="10" height="10" rx="2"><title>2026-04-09: 0</title></rect><rect class="l0" x="208" y="65" width="10" height="10" rx="2"><title>2026-04-10: 0</title></rect><rect class="l0" x="208" y="78" width="10" height="10" rx="2"><title>2026-04-11: 0</title></rect><rect class="l2" x="221" y="0" width="10" height="10" rx="2"><title>2026-04-12: 5</title></rect><rect class="l0" x="221" y="13" width="10" height="10" rx="2"><title>2026-04-13: 0</title></rect><rect class="l0" x="221" y="26" width="10" height="10" rx="2"><title>2026-04-14: 0</title></rect><rect class="l0" x="221" y="39" width="10" height="10" rx="2"><title>2026-04-15: 0</title></rect><rect class="l0" x="221" y="52" width="10" height="10" rx="2"><title>2026-04-16: 0</title></rect><rect class="l0" x="221" y="65" width="10" height="10" rx="2"><title>2026-04-17: 0</title></rect><rect class="l0" x="221" y="78" width="10" height="10" rx="2"><title>2026-04-18: 0</title></rect><rect class="l0" x="234" y="0" width="10" height="10" rx="2"><title>2026-04-19: 0</title></rect><rect class="l0" x="234" y="13" width="10" height="10" rx="2"><title>2026-04-20: 0</title></rect><rect class="l0" x="234" y="26" width="10" height="10" rx="2"><title>2026-04-21: 0</title></rect><rect class="l0" x="234" y="39" width="10" height="10" rx="2"><title>2026-04-22: 0</title></rect><rect class="l0" x="234" y="52" width="10" height="10" rx="2"><title>2026-04-23: 0</title></rect><rect class="l0" x="234" y="65" width="10" height="10" rx="2"><title>2026-04-24: 0</title></rect><rect class="l0" x="234" y="78" width="10" height="10" rx="2"><title>2026-04-25: 0</title></rect><rect class="l0" x="247" y="0" width="10" height="10" rx="2"><title>2026-04-26: 0</title></rect><rect class="l0" x="247" y="13" width="10" height="10" rx="2"><title>2026-04-27: 0</title></rect><rect class="l0" x="247" y="26" width="10" height="10" rx="2"><title>2026-04-28: 0</title></rect><rect class="l0" x="247" y="39" width="10" height="10" rx="2"><title>2026-04-29: 0</title></rect><rect class="l0" x="247" y="52" width="10" height="10" rx="2"><title>2026-04-30: 0</title></rect><rect class="l0" x="247" y="65" width="10" height="10" rx="2"><title>2026-05-01: 0</title></rect><rect class="l0" x="247" y="78" width="10" height="10" rx="2"><title>2026-05-02: 0</title></rect><rect class="l0" x="260" y="0" width="10" height="10" rx="2"><title>2026-05-03: 0</title></rect><rect class="l0" x="260" y="13" width="10" height="10" rx="2"><title>2026-05-04: 0</title></rect><rect class="l0" x="260" y="26" width="10" height="10" rx="2"><title>2026-05-05: 0</title></rect><rect class="l3" x="260" y="39" width="10" height="10" rx="2"><title>2026-05-06: 10</title></rect><rect class="l2" x="260" y="52" width="10" height="10" rx="2"><title>2026-05-07: 3</title></rect><rect class="l0" x="260" y="65" width="10" height="10" rx="2"><title>2026-05-08: 0</title></rect><rect class="l1" x="260" y="78" width="10" height="10" rx="2"><title>2026-05-09: 1</title></rect><rect class="l1" x="273" y="0" width="10" height="10" rx="2"><title>2026-05-10: 2</title></rect><rect class="l1" x="273" y="13" width="10" height="10" rx="2"><title>2026-05-11: 2</title></rect><rect class="l0" x="273" y="26" width="10" height="10" rx="2"><title>2026-05-12: 0</title></rect><rect class="l0" x="273" y="39" width="10" height="10" rx="2"><title>2026-05-13: 0</title></rect><rect class="l0" x="273" y="52" width="10" height="10" rx="2"><title>2026-05-14: 0</title></rect><rect class="l0" x="273" y="65" width="10" height="10" rx="2"><title>2026-05-15: 0</title></rect><rect class="l0" x="273" y="78" width="10" height="10" rx="2"><title>2026-05-16: 0</title></rect><rect class="l0" x="286" y="0" width="10" height="10" rx="2"><title>2026-05-17: 0</title></rect><rect class="l0" x="286" y="13" width="10" height="10" rx="2"><title>2026-05-18: 0</title></rect><rect class="l0" x="286" y="26" width="10" height="10" rx="2"><title>2026-05-19: 0</title></rect><rect class="l0" x="286" y="39" width="10" height="10" rx="2"><title>2026-05-20: 0</title></rect><rect class="l0" x="286" y="52" width="10" height="10" rx="2"><title>2026-05-21: 0</title></rect><rect class="l0" x="286" y="65" width="10" height="10" rx="2"><title>2026-05-22: 0</title></rect><rect class="l0" x="286" y="78" width="10" height="10" rx="2"><title>2026-05-23: 0</title></rect><rect class="l0" x="299" y="0" width="10" height="10" rx="2"><title>2026-05-24: 0</title></rect><rect class="l0" x="299" y="13" width="10" height="10" rx="2"><title>2026-05-25: 0</title></rect><rect class="l0" x="299" y="26" width="10" height="10" rx="2"><title>2026-05-26: 0</title></rect><rect class="l3" x="299" y="39" width="10" height="10" rx="2"><title>2026-05-27: 7</title></rect><rect class="l4" x="299" y="52" width="10" height="10" rx="2"><title>2026-05-28: 37</title></rect><rect class="l0" x="299" y="65" width="10" height="10" rx="2"><title>2026-05-29: 0</title></rect><rect class="l4" x="299" y="78" width="10" height="10" rx="2"><title>2026-05-30: 33</title></rect><rect class="l4" x="312" y="0" width="10" height="10" rx="2"><title>2026-05-31: 24</title></rect><rect class="l0" x="312" y="13" width="10" height="10" rx="2"><title>2026-06-01: 0</title></rect><rect class="l4" x="312" y="26" width="10" height="10" rx="2"><title>2026-06-02: 18</title></rect><rect class="l0" x="312" y="39" width="10" height="10" rx="2"><title>2026-06-03: 0</title></rect><rect class="l0" x="312" y="52" width="10" height="10" rx="2"><title>2026-06-04: 0</title></rect><rect class="l0" x="312" y="65" width="10" height="10" rx="2"><title>2026-06-05: 0</title></rect><rect class="l0" x="312" y="78" width="10" height="10" rx="2"><title>2026-06-06: 0</title></rect><rect class="l0" x="325" y="0" width="10" height="10" rx="2"><title>2026-06-07: 0</title></rect><rect class="l1" x="325" y="13" width="10" height="10" rx="2"><title>2026-06-08: 1</title></rect><rect class="l0" x="325" y="26" width="10" height="10" rx="2"><title>2026-06-09: 0</title></rect><rect class="l0" x="325" y="39" width="10" height="10" rx="2"><title>2026-06-10: 0</title></rect><rect class="l0" x="325" y="52" width="10" height="10" rx="2"><title>2026-06-11: 0</title></rect><rect class="l0" x="325" y="65" width="10" height="10" rx="2"><title>2026-06-12: 0</title></rect><rect class="l4" x="325" y="78" width="10" height="10" rx="2"><title>2026-06-13: 14</title></rect><rect class="l4" x="338" y="0" width="10" height="10" rx="2"><title>2026-06-14: 16</title></rect><rect class="l1" x="338" y="13" width="10" height="10" rx="2"><title>2026-06-15: 2</title></rect><rect class="l4" x="338" y="26" width="10" height="10" rx="2"><title>2026-06-16: 12</title></rect><rect class="l2" x="338" y="39" width="10" height="10" rx="2"><title>2026-06-17: 4</title></rect><rect class="l3" x="338" y="52" width="10" height="10" rx="2"><title>2026-06-18: 7</title></rect><rect class="l0" x="338" y="65" width="10" height="10" rx="2"><title>2026-06-19: 0</title></rect><rect class="l0" x="338" y="78" width="10" height="10" rx="2"><title>2026-06-20: 0</title></rect><rect class="l1" x="351" y="0" width="10" height="10" rx="2"><title>2026-06-21: 1</title></rect><rect class="l1" x="351" y="13" width="10" height="10" rx="2"><title>2026-06-22: 2</title></rect><rect class="l1" x="351" y="26" width="10" height="10" rx="2"><title>2026-06-23: 1</title></rect><rect class="l0" x="351" y="39" width="10" height="10" rx="2"><title>2026-06-24: 0</title></rect><rect class="l1" x="351" y="52" width="10" height="10" rx="2"><title>2026-06-25: 1</title></rect><rect class="l0" x="351" y="65" width="10" height="10" rx="2"><title>2026-06-26: 0</title></rect><rect class="l0" x="351" y="78" width="10" height="10" rx="2"><title>2026-06-27: 0</title></rect><rect class="l1" x="364" y="0" width="10" height="10" rx="2"><title>2026-06-28: 1</title></rect><rect class="l0" x="364" y="13" width="10" height="10" rx="2"><title>2026-06-29: 0</title></rect><rect class="l2" x="364" y="26" width="10" height="10" rx="2"><title>2026-06-30: 4</title></rect><rect class="l1" x="364" y="39" width="10" height="10" rx="2"><title>2026-07-01: 2</title></rect><rect class="l0" x="364" y="52" width="10" height="10" rx="2"><title>2026-07-02: 0</title></rect><rect class="l0" x="364" y="65" width="10" height="10" rx="2"><title>2026-07-03: 0</title></rect><rect class="l0" x="364" y="78" width="10" height="10" rx="2"><title>2026-07-04: 0</title></rect><rect class="l0" x="377" y="0" width="10" height="10" rx="2"><title>2026-07-05: 0</title></rect><rect class="l0" x="377" y="13" width="10" height="10" rx="2"><title>2026-07-06: 0</title></rect><rect class="l0" x="377" y="26" width="10" height="10" rx="2"><title>2026-07-07: 0</title></rect><rect class="l0" x="377" y="39" width="10" height="10" rx="2"><title>2026-07-08: 0</title></rect><rect class="l0" x="377" y="52" width="10" height="10" rx="2"><title>2026-07-09: 0</title></rect><rect class="l0" x="377" y="65" width="10" height="10" rx="2"><title>2026-07-10: 0</title></rect><rect class="l0" x="377" y="78" width="10" height="10" rx="2"><title>2026-07-11: 0</title></rect><rect class="l0" x="390" y="0" width="10" height="10" rx="2"><title>2026-07-12: 0</title></rect><rect class="l0" x="390" y="13" width="10" height="10" rx="2"><title>2026-07-13: 0</title></rect><rect class="l0" x="390" y="26" width="10" height="10" rx="2"><title>2026-07-14: 0</title></rect><rect class="l0" x="390" y="39" width="10" height="10" rx="2"><title>2026-07-15: 0</title></rect><rect class="l0" x="390" y="52" width="10" height="10" rx="2"><title>2026-07-16: 0</title></rect><rect class="l0" x="390" y="65" width="10" height="10" rx="2"><title>2026-07-17: 0</title></rect><rect class="l0" x="390" y="78" width="10" height="10" rx="2"><title>2026-07-18: 0</title></rect><rect class="l0" x="403" y="0" width="10" height="10" rx="2"><title>2026-07-19: 0</title></rect><rect class="l0" x="403" y="13" width="10" height="10" rx="2"><title>2026-07-20: 0</title></rect><rect class="l0" x="403" y="26" width="10" height="10" rx="2"><title>2026-07-21: 0</title></rect><rect class="l0" x="403" y="39" width="10" height="10" rx="2"><title>2026-07-22: 0</title></rect><rect class="l0" x="403" y="52" width="10" height="10" rx="2"><title>2026-07-23: 0</title></rect><rect class="l0" x="403" y="65" width="10" height="10" rx="2"><title>2026-07-24: 0</title></rect><rect class="l0" x="403" y="78" width="10" height="10" rx="2"><title>2026-07-25: 0</title></rect><rect class="l0" x="416" y="0" width="10" height="10" rx="2"><title>2026-07-26: 0</title></rect><rect class="l0" x="416" y="13" width="10" height="10" rx="2"><title>2026-07-27: 0</title></rect><rect class="l0" x="416" y="26" width="10" height="10" rx="2"><title>2026-07-28: 0</title></rect><rect class="l0" x="416" y="39" width="10" height="10" rx="2"><title>2026-07-29: 0</title></rect><rect class="l0" x="416" y="52" width="10" height="10" rx="2"><title>2026-07-30: 0</title></rect><rect class="l0" x="416" y="65" width="10" height="10" rx="2"><title>2026-07-31: 0</title></rect><rect class="l0" x="416" y="78" width="10" height="10" rx="2"><title>2026-08-01: 0</title></rect><rect class="l0" x="429" y="0" width="10" height="10" rx="2"><title>2026-08-02: 0</title></rect><rect class="l0" x="429" y="13" width="10" height="10" rx="2"><title>2026-08-03: 0</title></rect><rect class="l0" x="429" y="26" width="10" height="10" rx="2"><title>2026-08-04: 0</title></rect><rect class="l0" x="429" y="39" width="10" height="10" rx="2"><title>2026-08-05: 0</title></rect><rect class="l0" x="429" y="52" width="10" height="10" rx="2"><title>2026-08-06: 0</title></rect><rect class="l0" x="429" y="65" width="10" height="10" rx="2"><title>2026-08-07: 0</title></rect><rect class="l0" x="429" y="78" width="10" height="10" rx="2"><title>2026-08-08: 0</title></rect><rect class="l0" x="442" y="0" width="10" height="10" rx="2"><title>2026-08-09: 0</title></rect><rect class="l0" x="442" y="13" width="10" height="10" rx="2"><title>2026-08-10: 0</title></rect><rect class="l0" x="442" y="26" width="10" height="10" rx="2"><title>2026-08-11: 0</title></rect><rect class="l0" x="442" y="39" width="10" height="10" rx="2"><title>2026-08-12: 0</title></rect><rect class="l0" x="442" y="52" width="10" height="10" rx="2"><title>2026-08-13: 0</title></rect><rect class="l0" x="442" y="65" width="10" height="10" rx="2"><title>2026-08-14: 0</title></rect><rect class="l0" x="442" y="78" width="10" height="10" rx="2"><title>2026-08-15: 0</title></rect><rect class="l0" x="455" y="0" width="10" height="10" rx="2"><title>2026-08-16: 0</title></rect><rect class="l0" x="455" y="13" width="10" height="10" rx="2"><title>2026-08-17: 0</title></rect><rect class="l0" x="455" y="26" width="10" height="10" rx="2"><title>2026-08-18: 0</title></rect><rect class="l0" x="455" y="39" width="10" height="10" rx="2"><title>2026-08-19: 0</title></rect><rect class="l0" x="455" y="52" width="10" height="10" rx="2"><title>2026-08-20: 0</title></rect><rect class="l0" x="455" y="65" width="10" height="10" rx="2"><title>2026-08-21: 0</title></rect><rect class="l0" x="455" y="78" width="10" height="10" rx="2"><title>2026-08-22: 0</title></rect><rect class="l0" x="468" y="0" width="10" height="10" rx="2"><title>2026-08-23: 0</title></rect><rect class="l0" x="468" y="13" width="10" height="10" rx="2"><title>2026-08-24: 0</title></rect><rect class="l0" x="468" y="26" width="10" height="10" rx="2"><title>2026-08-25: 0</title></rect><rect class="l0" x="468" y="39" width="10" height="10" rx="2"><title>2026-08-26: 0</title></rect><rect class="l0" x="468" y="52" width="10" height="10" rx="2"><title>2026-08-27: 0</title></rect><rect class="l0" x="468" y="65" width="10" height="10" rx="2"><title>2026-08-28: 0</title></rect><rect class="l0" x="468" y="78" width="10" height="10" rx="2"><title>2026-08-29: 0</title></rect><rect class="l0" x="481" y="0" width="10" height="10" rx="2"><title>2026-08-30: 0</title></rect><rect class="l0" x="481" y="13" width="10" height="10" rx="2"><title>2026-08-31: 0</title></rect><rect class="l0" x="481" y="26" width="10" height="10" rx="2"><title>2026-09-01: 0</title></rect><rect class="l0" x="481" y="39" width="10" height="10" rx="2"><title>2026-09-02: 0</title></rect><rect class="l0" x="481" y="52" width="10" height="10" rx="2"><title>2026-09-03: 0</title></rect><rect class="l0" x="481" y="65" width="10" height="10" rx="2"><title>2026-09-04: 0</title></rect><rect class="l0" x="481" y="78" width="10" height="10" rx="2"><title>2026-09-05: 0</title></rect><rect class="l0" x="494" y="0" width="10" height="10" rx="2"><title>2026-09-06: 0</title></rect><rect class="l0" x="494" y="13" width="10" height="10" rx="2"><title>2026-09-07: 0</title></rect><rect class="l0" x="494" y="26" width="10" height="10" rx="2"><title>2026-09-08: 0</title></rect><rect class="l0" x="494" y="39" width="10" height="10" rx="2"><title>2026-09-09: 0</title></rect><rect class="l0" x="494" y="52" width="10" height="10" rx="2"><title>2026-09-10: 0</title></rect><rect class="l0" x="494" y="65" width="10" height="10" rx="2"><title>2026-09-11: 0</title></rect><rect class="l0" x="494" y="78" width="10" height="10" rx="2"><title>2026-09-12: 0</title></rect><rect class="l0" x="507" y="0" width="10" height="10" rx="2"><title>2026-09-13: 0</title></rect><rect class="l0" x="507" y="13" width="10" height="10" rx="2"><title>2026-09-14: 0</title></rect><rect class="l0" x="507" y="26" width="10" height="10" rx="2"><title>2026-09-15: 0</title></rect><rect class="l0" x="507" y="39" width="10" height="10" rx="2"><title>2026-09-16: 0</title></rect><rect class="l0" x="507" y="52" width="10" height="10" rx="2"><title>2026-09-17: 0</title></rect><rect class="l0" x="507" y="65" width="10" height="10" rx="2"><title>2026-09-18: 0</title></rect><rect class="l0" x="507" y="78" width="10" height="10" rx="2"><title>2026-09-19: 0</title></rect><rect class="l0" x="520" y="0" width="10" height="10" rx="2"><title>2026-09-20: 0</title></rect><rect class="l0" x="520" y="13" width="10" height="10" rx="2"><title>2026-09-21: 0</title></rect><rect class="l0" x="520" y="26" width="10" height="10" rx="2"><title>2026-09-22: 0</title></rect><rect class="l0" x="520" y="39" width="10" height="10" rx="2"><title>2026-09-23: 0</title></rect><rect class="l0" x="520" y="52" width="10" height="10" rx="2"><title>2026-09-24: 0</title></rect><rect class="l0" x="520" y="65" width="10" height="10" rx="2"><title>2026-09-25: 0</title></rect><rect class="l0" x="520" y="78" width="10" height="10" rx="2"><title>2026-09-26: 0</title></rect><rect class="l0" x="533" y="0" width="10" height="10" rx="2"><title>2026-09-27: 0</title></rect><rect class="l0" x="533" y="13" width="10" height="10" rx="2"><title>2026-09-28: 0</title></rect><rect class="l0" x="533" y="26" width="10" height="10" rx="2"><title>2026-09-29: 0</title></rect><rect class="l0" x="533" y="39" width="10" height="10" rx="2"><title>2026-09-30: 0</title></rect><rect class="l0" x="533" y="52" width="10" height="10" rx="2"><title>2026-10-01: 0</title></rect><rect class="l0" x="533" y="65" width="10" height="10" rx="2"><title>2026-10-02: 0</title></rect><rect class="l0" x="533" y="78" width="10" height="10" rx="2"><title>2026-10-03: 0</title></rect><rect class="l0" x="546" y="0" width="10" height="10" rx="2"><title>2026-10-04: 0</title></rect><rect class="l0" x="546" y="13" width="10" height="10" rx="2"><title>2026-10-05: 0</title></rect><rect class="l0" x="546" y="26" width="10" height="10" rx="2"><title>2026-10-06: 0</title></rect><rect class="l0" x="546" y="39" width="10" height="10" rx="2"><title>2026-10-07: 0</title></rect><rect class="l0" x="546" y="52" width="10" height="10" rx="2"><title>2026-10-08: 0</title></rect><rect class="l0" x="546" y="65" width="10" height="10" rx="2"><title>2026-10-09: 0</title></rect><rect class="l0" x="546" y="78" width="10" height="10" rx="2"><title>2026-10-10: 0</title></rect><rect class="l0" x="559" y="0" width="10" height="10" rx="2"><title>2026-10-11: 0</title></rect><rect class="l0" x="559" y="13" width="10" height="10" rx="2"><title>2026-10-12: 0</title></rect><rect class="l1" x="559" y="26" width="10" height="10" rx="2"><title>2026-10-13: 1</title></rect><rect class="l0" x="559" y="39" width="10" height="10" rx="2"><title>2026-10-14: 0</title></rect><rect class="l0" x="559" y="52" width="10" height="10" rx="2"><title>2026-10-15: 0</title></rect><rect class="l0" x="559" y="65" width="10" height="10" rx="2"><title>2026-10-16: 0</title></rect><rect class="l0" x="559" y="78" width="10" height="10" rx="2"><title>2026-10-17: 0</title></rect><rect class="l0" x="572" y="0" width="10" height="10" rx="2"><title>2026-10-18: 0</title></rect><rect class="l0" x="572" y="13" width="10" height="10" rx="2"><title>2026-10-19: 0</title></rect><rect class="l0" x="572" y="26" width="10" height="10" rx="2"><title>2026-10-20: 0</title></rect><rect class="l0" x="572" y="39" width="10" height="10" rx="2"><title>2026-10-21: 0</title></rect><rect class="l0" x="572" y="52" width="10" height="10" rx="2"><title>2026-10-22: 0</title></rect><rect class="l0" x="572" y="65" width="10" height="10" rx="2"><title>2026-10-23: 0</title></rect><rect class="l0" x="572" y="78" width="10" height="10" rx="2"><title>2026-10-24: 0</title></rect><rect class="l0" x="585" y="0" width="10" height="10" rx="2"><title>2026-10-25: 0</title></rect><rect class="l0" x="585" y="13" width="10" height="10" rx="2"><title>2026-10-26: 0</title></rect><rect class="l0" x="585" y="26" width="10" height="10" rx="2"><title>2026-10-27: 0</title></rect><rect class="l0" x="585" y="39" width="10" height="10" rx="2"><title>2026-10-28: 0</title></rect><rect class="l0" x="585" y="52" width="10" height="10" rx="2"><title>2026-10-29: 0</title></rect><rect class="l0" x="585" y="65" width="10" height="10" rx="2"><title>2026-10-30: 0</title></rect><rect class="l0" x="585" y="78" width="10" height="10" rx="2"><title>2026-10-31: 0</title></rect><rect class="l0" x="598" y="0" width="10" height="10" rx="2"><title>2026-11-01: 0</title></rect><rect class="l0" x="598" y="13" width="10" height="10" rx="2"><title>2026-11-02: 0</title></rect><rect class="l0" x="598" y="26" width="10" height="10" rx="2"><title>2026-11-03: 0</title></rect><rect class="l0" x="598" y="39" width="10" height="10" rx="2"><title>2026-11-04: 0</title></rect><rect class="l0" x="598" y="52" width="10" height="10" rx="2"><title>2026-11-05: 0</title></rect><rect class="l0" x="598" y="65" width="10" height="10" rx="2"><title>2026-11-06: 0</title></rect><rect class="l0" x="598" y="78" width="10" height="10" rx="2"><title>2026-11-07: 0</title></rect><rect class="l0" x="611" y="0" width="10" height="10" rx="2"><title>2026-11-08: 0</title></rect><rect class="l0" x="611" y="13" width="10" height="10" rx="2"><title>2026-11-09: 0</title></rect><rect class="l0" x="611" y="26" width="10" height="10" rx="2"><title>2026-11-10: 0</title></rect><rect class="l0" x="611" y="39" width="10" height="10" rx="2"><title>2026-11-11: 0</title></rect><rect class="l0" x="611" y="52" width="10" height="10" rx="2"><title>2026-11-12: 0</title></rect><rect class="l0" x="611" y="65" width="10" height="10" rx="2"><title>2026-11-13: 0</title></rect><rect class="l0" x="611" y="78" width="10" height="10" rx="2"><title>2026-11-14: 0</title></rect><rect class="l0" x="624" y="0" width="10" height="10" rx="2"><title>2026-11-15: 0</title></rect><rect class="l0" x="624" y="13" width="10" height="10" rx="2"><title>2026-11-16: 0</title></rect><rect class="l0" x="624" y="26" width="10" height="10" rx="2"><title>2026-11-17: 0</title></rect><rect class="l0" x="624" y="39" width="10" height="10" rx="2"><title>2026-11-18: 0</title></rect><rect class="l0" x="624" y="52" width="10" height="10" rx="2"><title>2026-11-19: 0</title></rect><rect class="l0" x="624" y="65" width="10" height="10" rx="2"><title>2026-11-20: 0</title></rect><rect class="l0" x="624" y="78" width="10" height="10" rx="2"><title>2026-11-21: 0</title></rect><rect class="l0" x="637" y="0" width="10" height="10" rx="2"><title>2026-11-22: 0</title></rect><rect class="l0" x="637" y="13" width="10" height="10" rx="2"><title>2026-11-23: 0</title></rect><rect class="l0" x="637" y="26" width="10" height="10" rx="2"><title>2026-11-24: 0</title></rect><rect class="l0" x="637" y="39" width="10" height="10" rx="2"><title>2026-11-25: 0</title></rect><rect class="l0" x="637" y="52" width="10" height="10" rx="2"><title>2026-11-26: 0</title></rect><rect class="l0" x="637" y="65" width="10" height="10" rx="2"><title>2026-11-27: 0</title></rect><rect class="l0" x="637" y="78" width="10" height="10" rx="2"><title>2026-11-28: 0</title></rect><rect class="l0" x="650" y="0" width="10" height="10" rx="2"><title>2026-11-29: 0</title></rect><rect class="l0" x="650" y="13" width="10" height="10" rx="2"><title>2026-11-30: 0</title></rect><rect class="l0" x="650" y="26" width="10" height="10" rx="2"><title>2026-12-01: 0</title></rect><rect class="l0" x="650" y="39" width="10" height="10" rx="2"><title>2026-12-02: 0</title></rect><rect class="l0" x="650" y="52" width="10" height="10" rx="2"><title>2026-12-03: 0</title></rect><rect class="l0" x="650" y="65" width="10" height="10" rx="2"><title>2026-12-04: 0</title></rect><rect class="l0" x="650" y="78" width="10" height="10" rx="2"><title>2026-12-05: 0</title></rect><rect class="l0" x="663" y="0" width="10" height="10" rx="2"><title>2026-12-06: 0</title></rect><rect class="l0" x="663" y="13" width="10" height="10" rx="2"><title>2026-12-07: 0</title></rect><rect class="l4" x="663" y="26" width="10" height="10" rx="2"><title>2026-12-08: 14</title></rect><rect class="l4" x="663" y="39" width="10" height="10" rx="2"><title>2026-12-09: 13</title></rect><rect class="l4" x="663" y="52" width="10" height="10" rx="2"><title>2026-12-10: 17</title></rect><rect class="l0" x="663" y="65" width="10" height="10" rx="2"><title>2026-12-11: 0</title></rect><rect class="l0" x="663" y="78" width="10" height="10" rx="2"><title>2026-12-12: 0</title></rect><rect class="l0" x="676" y="0" width="10" height="10" rx="2"><title>2026-12-13: 0</title></rect></svg></div>
+  </div>
+</div></section>
+
+<section id="more"><div class="wrap sec">
+  <h2>Education &amp; more</h2>
+  <dl class="facts rv">
+    <dt>Education</dt><dd>Senior Secondary, 2013 – 2015</dd>
+    <dt>Certifications</dt><dd>SQL — HackerRank, 06/2026<br>Delivering Exceptional Customer Support — HubSpot Academy, 06/2026<br>Claude 101 (course completion badge) — Claude Academy, 12/2026</dd>
+    <dt>Badges</dt><dd>Maven Analytics: Coffee Shop Sales Dashboard and Toy Store KPI Report, 2024</dd>
+    <dt>Languages</dt><dd>English, Urdu</dd>
+    <dt>Volunteer</dt><dd>Management Tickets, Formula 1 STC Saudi Arabian Grand Prix 2022, Jeddah, 03/2022 – 04/2022</dd>
+  </dl>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap sec">
+  <h2>Contact</h2>
+  <div>
+    <p class="big">Let's talk about <em>retention.</em></p>
+    <div class="links">
+      <a href="mailto:usman.siddique891@gmail.com">usman.siddique891@gmail.com</a>
+      <a href="tel:+966508644538">+966 50 864 4538</a>
+      <a href="https://www.linkedin.com/in/usman-siddique-a2620722a/" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Usman Siddique · Riyadh, Saudi Arabia</div></footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const heat=document.querySelector('.heat');
+heat.querySelectorAll('rect').forEach((r,i)=>r.style.setProperty('--i',i));
+io.observe(heat);
+const bar=document.getElementById('bar');
+addEventListener('scroll',()=>{bar.style.transform='scaleX('+scrollY/(document.documentElement.scrollHeight-innerHeight)+')'},{passive:true});
+if(!rm)document.querySelectorAll('.stat b').forEach(b=>{const m=b.textContent.match(/^(\D*)(\d+)(.*)$/);if(!m)return;const n=+m[2],t=performance.now()+500;
+const f=now=>{const p=Math.min(1,(now-t)/1200);b.textContent=m[1]+Math.round(n*(1-Math.pow(1-Math.max(p,0),3)))+m[3];if(p<1)requestAnimationFrame(f)};b.textContent=m[1]+0+m[3];requestAnimationFrame(f)});
+</script>
+</body>
+</html>
