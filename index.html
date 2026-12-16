@@ -98,8 +98,8 @@ dt{font-weight:600}dd{color:var(--ink-2)}
 .shots{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:1rem}
 .shots img{width:100%;height:auto;aspect-ratio:1280/690;object-fit:cover;object-position:top;border:1px solid var(--line);box-shadow:5px 5px 0 var(--paper-2)}
 .model{margin-top:1rem}
-.heat{overflow-x:auto}
-.heat svg{display:block;width:100%;min-width:560px;height:auto}
+.heat{overflow:hidden;display:flex;justify-content:flex-end}
+.heat svg{display:block;flex:none;width:100%;min-width:560px;height:auto}
 .heat .l0{fill:var(--paper-2)}.heat .l1{fill:#b7c4f1}.heat .l2{fill:#7e96e6}.heat .l3{fill:#3157D5}.heat .l4{fill:#1d3585}
 .sec>*{min-width:0}
 
@@ -333,16 +333,16 @@ section:not(#work){content-visibility:auto;contain-intrinsic-size:auto 700px}
       </div>
     </aside>
     <div class="gallery" role="group" aria-label="Appreciation post, 10 slides, scroll sideways">
-      <button type="button" class="zoom" aria-label="Enlarge slide 1 of 10"><img src="img/appreciation-01.jpg" alt="Meet Usman Siddique, customer retention lead" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 2 of 10"><img src="img/appreciation-02.jpg" alt="Joined on 27 May 2022 as a Customer Success Executive" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 3 of 10"><img src="img/appreciation-03.jpg" alt="Every step forward added up: today customer retention lead, leading process and automation" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 4 of 10"><img src="img/appreciation-04.jpg" alt="Proud of ideas turning into faster processes, happier customers and a stronger team" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 5 of 10"><img src="img/appreciation-05.jpg" alt="He thrives on solving what others find complicated" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 6 of 10"><img src="img/appreciation-06.jpg" alt="Usman believes Tracking feels less like work and more like family" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 7 of 10"><img src="img/appreciation-07.jpg" alt="Dashboards, renewal automation, attendance system, WhatsApp assistant and Auto Call Pro" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 8 of 10"><img src="img/appreciation-08.jpg" alt="New challenges solved with automation and smarter workflows" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 9 of 10"><img src="img/appreciation-09.jpg" alt="Hear it from him: a journey of growth, innovation and learning" width="1080" height="1350" loading="lazy"></button>
-      <button type="button" class="zoom" aria-label="Enlarge slide 10 of 10"><img src="img/appreciation-10.jpg" alt="Thank you Usman for growing with Tracking" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 1 of 10"><img src="img/appreciation-01-thumb.webp" data-full="img/appreciation-01.jpg" alt="Meet Usman Siddique, customer retention lead" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 2 of 10"><img src="img/appreciation-02-thumb.webp" data-full="img/appreciation-02.jpg" alt="Joined on 27 May 2022 as a Customer Success Executive" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 3 of 10"><img src="img/appreciation-03-thumb.webp" data-full="img/appreciation-03.jpg" alt="Every step forward added up: today customer retention lead, leading process and automation" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 4 of 10"><img src="img/appreciation-04-thumb.webp" data-full="img/appreciation-04.jpg" alt="Proud of ideas turning into faster processes, happier customers and a stronger team" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 5 of 10"><img src="img/appreciation-05-thumb.webp" data-full="img/appreciation-05.jpg" alt="He thrives on solving what others find complicated" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 6 of 10"><img src="img/appreciation-06-thumb.webp" data-full="img/appreciation-06.jpg" alt="Usman believes Tracking feels less like work and more like family" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 7 of 10"><img src="img/appreciation-07-thumb.webp" data-full="img/appreciation-07.jpg" alt="Dashboards, renewal automation, attendance system, WhatsApp assistant and Auto Call Pro" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 8 of 10"><img src="img/appreciation-08-thumb.webp" data-full="img/appreciation-08.jpg" alt="New challenges solved with automation and smarter workflows" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 9 of 10"><img src="img/appreciation-09-thumb.webp" data-full="img/appreciation-09.jpg" alt="Hear it from him: a journey of growth, innovation and learning" width="1080" height="1350" loading="lazy"></button>
+      <button type="button" class="zoom" aria-label="Enlarge slide 10 of 10"><img src="img/appreciation-10-thumb.webp" data-full="img/appreciation-10.jpg" alt="Thank you Usman for growing with Tracking" width="1080" height="1350" loading="lazy"></button>
     </div>
     <dl class="facts rv">
     <dt>Education</dt><dd>Senior Secondary, 2013 – 2015</dd>
@@ -450,7 +450,7 @@ if(seen&&!hold&&!document.querySelector('#lb[open]')){const loop=gal.children[n]
 requestAnimationFrame(step)};
 requestAnimationFrame(step)}
 const lb=document.getElementById('lb');
-document.querySelectorAll('.zoom').forEach(b=>b.addEventListener('click',()=>{const s=b.querySelector('img'),i=lb.querySelector('img');i.src=s.src;i.alt=s.alt;lb.showModal()}));
+document.querySelectorAll('.zoom').forEach(b=>b.addEventListener('click',()=>{const s=b.querySelector('img'),i=lb.querySelector('img');i.src=s.dataset.full||s.src;i.alt=s.alt;lb.showModal()}));
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 document.getElementById('yr').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
